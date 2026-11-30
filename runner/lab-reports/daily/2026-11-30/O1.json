@@ -1,0 +1,75 @@
+{
+ "player": "O1",
+ "name": "الليلي",
+ "date": "2026-11-30",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12804.89,
+ "cash": 6941.53,
+ "dayPnl": 18.88,
+ "totalPnl": -195.11,
+ "totalReturnPct": -1.501,
+ "drawdownPct": 1.81,
+ "maxDrawdownPct": 2.11,
+ "positions": [
+  {
+   "book": "O1",
+   "sym": "SPY",
+   "qty": 8,
+   "avgCost": 734.07,
+   "close": 732.92,
+   "value": 5863.36,
+   "entryDate": "2026-11-30"
+  }
+ ],
+ "orders": [
+  {
+   "cid": "o1-20261130-SPY-B-r73400",
+   "sym": "SPY",
+   "side": "buy",
+   "type": "market",
+   "tif": "day",
+   "qty": 8,
+   "filled": 8,
+   "status": "filled"
+  }
+ ],
+ "fills": [
+  {
+   "book": "O1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 8,
+   "price": 731.83,
+   "cid": null,
+   "kind": "cross",
+   "tif": "cross",
+   "expectedRef": 728.32,
+   "slipVsRefPct": 0.482,
+   "auctionPrice": 731.83,
+   "slipVsAuctionPct": 0
+  },
+  {
+   "book": "O1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 8,
+   "price": 734.07,
+   "cid": "o1-20261130-SPY-B-r73400",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 734,
+   "slipVsRefPct": 0.01,
+   "auctionPrice": 732.92,
+   "slipVsAuctionPct": 0.157,
+   "closeBuy": true,
+   "measure": "slipVsRefPct = التنفيذ مقابل سعر ما قبل الإرسال • slipVsAuctionPct = مقابل الإغلاق الرسمي (يشمل حركة السوق بين وقت الإرسال الفعلي والإغلاق، ليس كله انزلاقًا)"
+  }
+ ],
+ "tradesClosedToday": 1,
+ "tradesClosedTotal": 23,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12387.86
+ }
+}

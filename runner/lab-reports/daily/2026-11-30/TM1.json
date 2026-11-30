@@ -1,0 +1,87 @@
+{
+ "player": "TM1",
+ "name": "الموسمي",
+ "date": "2026-11-30",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 13020.55,
+ "cash": 560.91,
+ "dayPnl": 21.68,
+ "totalPnl": 20.55,
+ "totalReturnPct": 0.158,
+ "drawdownPct": 0.27,
+ "maxDrawdownPct": 0.7,
+ "positions": [
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "qty": 17,
+   "avgCost": 731.6447,
+   "close": 732.92,
+   "value": 12459.64,
+   "entryDate": "2026-11-30"
+  }
+ ],
+ "orders": [
+  {
+   "cid": "tm1-20261130-SPY-B-r72832",
+   "sym": "SPY",
+   "side": "buy",
+   "type": "market",
+   "tif": "opg",
+   "qty": 7,
+   "filled": 7,
+   "status": "filled"
+  }
+ ],
+ "fills": [
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 2,
+   "price": 731.83,
+   "cid": null,
+   "kind": "cross",
+   "tif": "cross",
+   "expectedRef": 728.32,
+   "slipVsRefPct": 0.482,
+   "auctionPrice": 731.83,
+   "slipVsAuctionPct": 0
+  },
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 8,
+   "price": 731.83,
+   "cid": null,
+   "kind": "cross",
+   "tif": "cross",
+   "expectedRef": 728.32,
+   "slipVsRefPct": 0.482,
+   "auctionPrice": 731.83,
+   "slipVsAuctionPct": 0
+  },
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 7,
+   "price": 731.38,
+   "cid": "tm1-20261130-SPY-B-r72832",
+   "kind": "fill",
+   "tif": "opg",
+   "expectedRef": 728.32,
+   "slipVsRefPct": 0.42,
+   "auctionPrice": 731.83,
+   "slipVsAuctionPct": -0.061
+  }
+ ],
+ "tradesClosedToday": 0,
+ "tradesClosedTotal": 1,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12387.86
+ }
+}
