@@ -737,9 +737,9 @@
    "base": "CHEAP",
    "virtual": true,
    "noOrders": true,
-   "equity": 13116.4,
-   "totalReturnPct": 0.895,
-   "maxDrawdownPct": 3.613,
+   "equity": 13071.53,
+   "totalReturnPct": 0.55,
+   "maxDrawdownPct": 3.866,
    "tradesClosed": 25,
    "openPositions": [
     "GNW",
@@ -830,6 +830,15 @@
      "exitDate": "2026-10-29"
     },
     {
+     "sym": "TAL",
+     "entry": 10.39,
+     "exit": 9.8,
+     "qty": 98,
+     "pnl": -57.82,
+     "reason": "time",
+     "exitDate": "2026-10-29"
+    },
+    {
      "sym": "IEP",
      "entry": 5.69,
      "exit": 5.2,
@@ -837,15 +846,6 @@
      "pnl": -127.4,
      "reason": "stop",
      "exitDate": "2026-10-29"
-    },
-    {
-     "sym": "TAL",
-     "entry": 10.35,
-     "exit": 10.21,
-     "qty": 100,
-     "pnl": -14,
-     "reason": "time",
-     "exitDate": "2026-10-30"
     },
     {
      "sym": "GLAS",
@@ -869,8 +869,8 @@
      "sym": "IEP",
      "entry": 5.2,
      "exit": 5.16,
-     "qty": 228,
-     "pnl": -9.12,
+     "qty": 227,
+     "pnl": -9.08,
      "reason": "time",
      "exitDate": "2026-11-06"
     },
@@ -896,8 +896,8 @@
      "sym": "VTS",
      "entry": 14.9,
      "exit": 15.32,
-     "qty": 73,
-     "pnl": 30.66,
+     "qty": 72,
+     "pnl": 30.24,
      "reason": "time",
      "exitDate": "2026-11-12"
     },
@@ -923,8 +923,8 @@
      "sym": "TBLA",
      "entry": 2.18,
      "exit": 2.14,
-     "qty": 223,
-     "pnl": -8.92,
+     "qty": 222,
+     "pnl": -8.88,
      "reason": "time",
      "exitDate": "2026-11-13"
     },
@@ -932,8 +932,8 @@
      "sym": "VRRM",
      "entry": 2.03,
      "exit": 1.71,
-     "qty": 203,
-     "pnl": -64.96,
+     "qty": 202,
+     "pnl": -64.64,
      "reason": "time",
      "exitDate": "2026-11-19"
     },
@@ -950,8 +950,8 @@
      "sym": "ABR",
      "entry": 1.31,
      "exit": 1.1,
-     "qty": 224,
-     "pnl": -47.04,
+     "qty": 223,
+     "pnl": -46.83,
      "reason": "time",
      "exitDate": "2026-11-20"
     },
@@ -959,8 +959,8 @@
      "sym": "NXH",
      "entry": 1.25,
      "exit": 1.02,
-     "qty": 256,
-     "pnl": -58.88,
+     "qty": 255,
+     "pnl": -58.65,
      "reason": "time",
      "exitDate": "2026-11-20"
     },
@@ -968,8 +968,8 @@
      "sym": "STLA",
      "entry": 3.58,
      "exit": 3.88,
-     "qty": 229,
-     "pnl": 68.7,
+     "qty": 228,
+     "pnl": 68.4,
      "reason": "time",
      "exitDate": "2026-11-27"
     }
