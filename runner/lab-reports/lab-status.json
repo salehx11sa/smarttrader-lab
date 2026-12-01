@@ -1,7 +1,7 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-11-30T23:42:33.680Z",
+ "at": "2026-12-01T01:54:29.254Z",
  "cmd": "lab-overnight",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
@@ -9,7 +9,10 @@
  "daysElapsed": 38,
  "trading": true,
  "halt": false,
- "entryGates": null,
+ "entryGates": {
+  "ok": true,
+  "why": []
+ },
  "flags": [],
  "players": [
   {
@@ -38,7 +41,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12387.86,
-   "equityNow": 12421.34,
+   "equityNow": 12414.86,
    "totalReturnPct": -4.709,
    "maxDrawdownPct": 10.35,
    "drawdownPct": 5.22,
@@ -80,7 +83,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12371.62,
-   "equityNow": 12387.82,
+   "equityNow": 12382.27,
    "totalReturnPct": -4.834,
    "maxDrawdownPct": 10.2,
    "drawdownPct": 5.24,
@@ -101,7 +104,7 @@
    "name": "الموسمي",
    "retired": null,
    "equityClose": 13020.55,
-   "equityNow": 13038.91,
+   "equityNow": 13032.62,
    "totalReturnPct": 0.158,
    "maxDrawdownPct": 0.7,
    "drawdownPct": 0.27,
@@ -122,7 +125,7 @@
    "name": "الليلي",
    "retired": null,
    "equityClose": 12804.89,
-   "equityNow": 12813.53,
+   "equityNow": 12810.57,
    "totalReturnPct": -1.501,
    "maxDrawdownPct": 2.11,
    "drawdownPct": 1.81,
@@ -164,7 +167,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12853.52,
-   "equityNow": 12858.92,
+   "equityNow": 12857.07,
    "totalReturnPct": -1.127,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 1.13,
@@ -348,8 +351,8 @@
   },
   {
    "id": "CHEAP-rsi5",
-   "totalReturnPct": 0.831,
-   "maxDrawdownPct": 3.613,
+   "totalReturnPct": 0.484,
+   "maxDrawdownPct": 3.866,
    "tradesClosed": 28
   }
  ],
