@@ -1,10 +1,10 @@
 {
- "runId": "46876336575",
+ "runId": "46880683634",
  "runAttempt": "1",
  "cmd": "lab-overnight",
- "reportFile": "2026-12-02T11-58-40-938Z-lab-overnight.json",
- "reportSha256": "31ead267f92a7e87bbfb40238d52629bd15ba0ccda97711d2f7c988ee86ae655",
+ "reportFile": "2026-12-02T12-24-53-876Z-lab-overnight.json",
+ "reportSha256": "42dfe7f881e1c3f44ad5d6ece87aef6b78668d598054975eb6cee54eabf8f401",
  "recorded": true,
  "exitCode": 0,
- "at": "2026-12-02T11:58:40.942Z"
+ "at": "2026-12-02T12:24:53.880Z"
 }
