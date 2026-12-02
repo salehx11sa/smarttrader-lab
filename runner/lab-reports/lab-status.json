@@ -1,7 +1,7 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-01T23:42:32.455Z",
+ "at": "2026-12-02T01:54:37.271Z",
  "cmd": "lab-overnight",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
@@ -9,7 +9,10 @@
  "daysElapsed": 39,
  "trading": true,
  "halt": false,
- "entryGates": null,
+ "entryGates": {
+  "ok": true,
+  "why": []
+ },
  "flags": [],
  "players": [
   {
@@ -38,7 +41,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12504.68,
-   "equityNow": 12492.98,
+   "equityNow": 12492.8,
    "totalReturnPct": -3.81,
    "maxDrawdownPct": 10.35,
    "drawdownPct": 4.32,
@@ -80,7 +83,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12463.57,
-   "equityNow": 12452.16,
+   "equityNow": 12449.17,
    "totalReturnPct": -4.126,
    "maxDrawdownPct": 10.2,
    "drawdownPct": 4.54,
@@ -101,7 +104,7 @@
    "name": "الموسمي",
    "retired": null,
    "equityClose": 13124.76,
-   "equityNow": 13111.83,
+   "equityNow": 13108.44,
    "totalReturnPct": 0.96,
    "maxDrawdownPct": 0.7,
    "drawdownPct": 0,
@@ -164,7 +167,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12875.78,
-   "equityNow": 12872.74,
+   "equityNow": 12871.94,
    "totalReturnPct": -0.956,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 0.96,

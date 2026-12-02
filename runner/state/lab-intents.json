@@ -5306,5 +5306,25 @@
    "intents": [],
    "crosses": []
   }
+ ],
+ "2026-12-02": [
+  {
+   "at": "2026-12-02T01:54:08.902Z",
+   "runId": "46790834275",
+   "runStartedAt": "2026-12-02T01:53:57.898Z",
+   "intents": [
+    {
+     "book": "LEARN.O1",
+     "sym": "SPY",
+     "side": "sell",
+     "qty": 1,
+     "ref": 739.05,
+     "reason": "O1: بيع عند الافتتاح",
+     "tif": "opg",
+     "exit": true
+    }
+   ],
+   "crosses": []
+  }
  ]
 }
