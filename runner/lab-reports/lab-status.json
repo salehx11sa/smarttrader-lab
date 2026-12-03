@@ -1,18 +1,15 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-03T14:12:42.941Z",
- "cmd": "lab-overnight",
+ "at": "2026-12-03T14:37:02.410Z",
+ "cmd": "lab-postopen",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
  "lastCompletedDay": "2026-12-02",
  "daysElapsed": 40,
  "trading": true,
  "halt": false,
- "entryGates": {
-  "ok": true,
-  "why": []
- },
+ "entryGates": null,
  "flags": [],
  "players": [
   {
@@ -41,7 +38,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12501.8,
-   "equityNow": 12422.21,
+   "equityNow": 12424.58,
    "totalReturnPct": -3.832,
    "maxDrawdownPct": 10.35,
    "drawdownPct": 4.35,
@@ -83,7 +80,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12460.72,
-   "equityNow": 12388.72,
+   "equityNow": 12391.57,
    "totalReturnPct": -4.148,
    "maxDrawdownPct": 10.2,
    "drawdownPct": 4.56,
@@ -104,7 +101,7 @@
    "name": "الموسمي",
    "retired": null,
    "equityClose": 13121.53,
-   "equityNow": 13039.93,
+   "equityNow": 13043.16,
    "totalReturnPct": 0.935,
    "maxDrawdownPct": 0.7,
    "drawdownPct": 0.02,
@@ -125,11 +122,11 @@
    "name": "الليلي",
    "retired": null,
    "equityClose": 12810.43,
-   "equityNow": 12772.03,
+   "equityNow": 12769.31,
    "totalReturnPct": -1.458,
    "maxDrawdownPct": 2.11,
    "drawdownPct": 1.77,
-   "tradesClosed": 24,
+   "tradesClosed": 25,
    "killed": null,
    "sinceT0": {
     "t0": "2026-10-15",
@@ -167,11 +164,11 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12872.35,
-   "equityNow": 12853.15,
+   "equityNow": 12853.2,
    "totalReturnPct": -0.982,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 0.98,
-   "tradesClosed": 43,
+   "tradesClosed": 44,
    "killed": null,
    "sinceT0": {
     "t0": "2026-10-15",
@@ -226,7 +223,28 @@
   },
   "note": "الحَكَم القديم (opg) متقاعد؛ سجله محفوظ كما هو"
  },
- "fallbackExits": null,
+ "fallbackExits": [
+  {
+   "at": "2026-12-03T14:37:02.394Z",
+   "book": "O1",
+   "sym": "SPY",
+   "origCid": "o1-20261203-SPY-S",
+   "origStatus": "filled",
+   "origQty": 8,
+   "origFilled": 8,
+   "result": "not-needed"
+  },
+  {
+   "at": "2026-12-03T14:37:02.394Z",
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "origCid": "ln1-o1-20261203-SPY-S",
+   "origStatus": "filled",
+   "origQty": 1,
+   "origFilled": 1,
+   "result": "not-needed"
+  }
+ ],
  "refH": {
   "id": "REF-H",
   "label": "REF-H (افتراضي، حسابي فقط)",
@@ -445,11 +463,16 @@
   ],
   "note": "protection-sla-breach يمنع دخول OPG الجديد لـS1 وCHEAP وLEARN.S1 وLEARN.CHEAP فقط؛ الحماية والخروج مستمران وبقية الدفاتر لا تتأثر. يُرفع بـlab-clear-flags فقط."
  },
- "protectPass": null,
+ "protectPass": {
+  "status": "complete",
+  "rounds": 1,
+  "exits": [],
+  "failed": [],
+  "note": "خروج الحماية يُتتبع حتى التعبئة؛ لا يُعد منتهيًا قبل زوال الكمية"
+ },
  "reconPending": {
   "active": [],
   "resolvedCount": 1
  },
- "successRule": "النجاح = عائد أعلى من الحكَم REF2 منذ T0 + أقصى هبوط منذ T0 ليس أسوأ منه + 20 صفقة مغلقة على الأقل (للاعبين النشطين). الحكم النهائي عند 2027-01-07 فقط.",
- "protectAt": "2026-12-03T14:31:40.671Z"
+ "successRule": "النجاح = عائد أعلى من الحكَم REF2 منذ T0 + أقصى هبوط منذ T0 ليس أسوأ منه + 20 صفقة مغلقة على الأقل (للاعبين النشطين). الحكم النهائي عند 2027-01-07 فقط."
 }
