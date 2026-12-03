@@ -1,0 +1,108 @@
+{
+ "player": "LEARN",
+ "name": "المتعلّم",
+ "date": "2026-12-03",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12868.36,
+ "cash": 9911.64,
+ "dayPnl": -3.99,
+ "totalPnl": -131.64,
+ "totalReturnPct": -1.013,
+ "drawdownPct": 1.01,
+ "maxDrawdownPct": 2.34,
+ "positions": [
+  {
+   "book": "LEARN.T1",
+   "sym": "SPY",
+   "qty": 3,
+   "avgCost": 778.78,
+   "close": 739.18,
+   "value": 2217.54,
+   "entryDate": "2026-10-12"
+  },
+  {
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "qty": 1,
+   "avgCost": 738.81,
+   "close": 739.18,
+   "value": 739.18,
+   "entryDate": "2026-12-03"
+  }
+ ],
+ "orders": [
+  {
+   "cid": "ln1-o1-20261203-SPY-S",
+   "sym": "SPY",
+   "side": "sell",
+   "type": "market",
+   "tif": "opg",
+   "qty": 1,
+   "filled": 1,
+   "status": "filled"
+  },
+  {
+   "cid": "ln1-o1-20261203-SPY-B-r73881",
+   "sym": "SPY",
+   "side": "buy",
+   "type": "market",
+   "tif": "day",
+   "qty": 1,
+   "filled": 1,
+   "status": "filled"
+  }
+ ],
+ "fills": [
+  {
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 1,
+   "price": 733.54,
+   "cid": "ln1-o1-20261203-SPY-S",
+   "kind": "fill",
+   "tif": "opg",
+   "expectedRef": null,
+   "slipVsRefPct": null,
+   "auctionPrice": 733.1,
+   "slipVsAuctionPct": 0.06
+  },
+  {
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 1,
+   "price": 738.81,
+   "cid": "ln1-o1-20261203-SPY-B-r73881",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 738.81,
+   "slipVsRefPct": 0,
+   "auctionPrice": 739.18,
+   "slipVsAuctionPct": -0.05,
+   "closeBuy": true,
+   "measure": "slipVsRefPct = التنفيذ مقابل سعر ما قبل الإرسال • slipVsAuctionPct = مقابل الإغلاق الرسمي (يشمل حركة السوق بين وقت الإرسال الفعلي والإغلاق، ليس كله انزلاقًا)"
+  }
+ ],
+ "tradesClosedToday": 1,
+ "tradesClosedTotal": 44,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12507.38
+ },
+ "learnWeights": {
+  "S1": 0.3125,
+  "T1": 0.125,
+  "TM1": 0.25,
+  "O1": 0.1875,
+  "CHEAP": 0.125
+ },
+ "learnBudgets": {
+  "S1": 4016.72,
+  "T1": 1606.69,
+  "TM1": 3213.38,
+  "O1": 2410.03,
+  "CHEAP": 1606.69
+ }
+}
