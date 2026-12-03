@@ -5396,5 +5396,35 @@
    "intents": [],
    "crosses": []
   }
+ ],
+ "2026-12-03": [
+  {
+   "at": "2026-12-03T01:54:14.621Z",
+   "runId": "47015293744",
+   "runStartedAt": "2026-12-03T01:54:00.020Z",
+   "intents": [
+    {
+     "book": "O1",
+     "sym": "SPY",
+     "side": "sell",
+     "qty": 8,
+     "ref": 738.86,
+     "reason": "O1: بيع عند الافتتاح",
+     "tif": "opg",
+     "exit": true
+    },
+    {
+     "book": "LEARN.O1",
+     "sym": "SPY",
+     "side": "sell",
+     "qty": 1,
+     "ref": 738.86,
+     "reason": "O1: بيع عند الافتتاح",
+     "tif": "opg",
+     "exit": true
+    }
+   ],
+   "crosses": []
+  }
  ]
 }
