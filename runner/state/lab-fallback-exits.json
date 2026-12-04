@@ -767,6 +767,32 @@
    "late": false,
    "at": "2026-12-02T14:36:59.290Z",
    "result": "submitted"
+  },
+  "ln1-o1-20261204-SPY-S-R1": {
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "origCid": "ln1-o1-20261204-SPY-S",
+   "origStatus": "expired",
+   "origQty": 1,
+   "origFilled": 0,
+   "qty": 1,
+   "prePx": 734.6784,
+   "late": false,
+   "at": "2026-12-04T14:36:57.887Z",
+   "result": "submitted"
+  },
+  "tm1-20261204-SPY-S-R1": {
+   "book": "TM1",
+   "sym": "SPY",
+   "origCid": "tm1-20261204-SPY-S",
+   "origStatus": "expired",
+   "origQty": 17,
+   "origFilled": 0,
+   "qty": 17,
+   "prePx": 734.6784,
+   "late": false,
+   "at": "2026-12-04T14:36:57.913Z",
+   "result": "submitted"
   }
  }
 }
