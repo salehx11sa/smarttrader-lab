@@ -1,6 +1,6 @@
 {
  "v": 1,
- "at": "2026-12-04T14:37:01.129Z",
+ "at": "2026-12-04T14:42:00.587Z",
  "today": "2026-12-04",
  "unsettled": [
   {
@@ -37,6 +37,34 @@
    "tradeDate": "2026-12-04",
    "settleDate": "2026-12-07",
    "proceeds": 734.58
+  },
+  {
+   "id": "20261204093702079::e2080d4d-014f-4cbb-a2f4-7d44dd94d76f",
+   "symbol": "SPY",
+   "tradeDate": "2026-12-04",
+   "settleDate": "2026-12-07",
+   "proceeds": 3672.8
+  },
+  {
+   "id": "20261204093703715::c4f3cfd0-1fe1-4942-befa-bc3622d19186",
+   "symbol": "SPY",
+   "tradeDate": "2026-12-04",
+   "settleDate": "2026-12-07",
+   "proceeds": 5875.68
+  },
+  {
+   "id": "20261204093705649::ad1e25e4-1214-4185-bee9-5ebfc83fed52",
+   "symbol": "SPY",
+   "tradeDate": "2026-12-04",
+   "settleDate": "2026-12-07",
+   "proceeds": 1468.9
+  },
+  {
+   "id": "20261204093707676::1d5fded2-0443-433c-885c-60696d2e9b0b",
+   "symbol": "SPY",
+   "tradeDate": "2026-12-04",
+   "settleDate": "2026-12-07",
+   "proceeds": 734.74
   }
  ]
 }
