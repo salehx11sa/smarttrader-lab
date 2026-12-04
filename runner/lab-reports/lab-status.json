@@ -1,7 +1,7 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-04T15:13:58.883Z",
+ "at": "2026-12-04T16:47:57.551Z",
  "cmd": "lab-postopen",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
@@ -38,7 +38,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12507.38,
-   "equityNow": 12372.02,
+   "equityNow": 12377.15,
    "totalReturnPct": -3.789,
    "maxDrawdownPct": 10.35,
    "drawdownPct": 4.3,
@@ -80,7 +80,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12465.52,
-   "equityNow": 12343.72,
+   "equityNow": 12347.92,
    "totalReturnPct": -4.111,
    "maxDrawdownPct": 10.2,
    "drawdownPct": 4.53,
@@ -164,7 +164,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12868.36,
-   "equityNow": 12839.4,
+   "equityNow": 12840.24,
    "totalReturnPct": -1.013,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 1.01,
@@ -225,7 +225,7 @@
  },
  "fallbackExits": [
   {
-   "at": "2026-12-04T15:13:58.863Z",
+   "at": "2026-12-04T16:47:57.534Z",
    "book": "LEARN.O1",
    "sym": "SPY",
    "origCid": "ln1-o1-20261204-SPY-S",
@@ -239,7 +239,7 @@
    "fallbackFilled": 1
   },
   {
-   "at": "2026-12-04T15:13:58.863Z",
+   "at": "2026-12-04T16:47:57.534Z",
    "book": "O1",
    "sym": "SPY",
    "origCid": "o1-20261204-SPY-S",
@@ -249,7 +249,7 @@
    "result": "not-needed"
   },
   {
-   "at": "2026-12-04T15:13:58.863Z",
+   "at": "2026-12-04T16:47:57.534Z",
    "book": "TM1",
    "sym": "SPY",
    "origCid": "tm1-20261204-SPY-S",
