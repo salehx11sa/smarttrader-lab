@@ -1,0 +1,120 @@
+{
+ "player": "TM1",
+ "name": "الموسمي",
+ "date": "2026-12-04",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 13047.62,
+ "cash": 13047.62,
+ "dayPnl": -79.35,
+ "totalPnl": 47.62,
+ "totalReturnPct": 0.366,
+ "drawdownPct": 0.6,
+ "maxDrawdownPct": 0.7,
+ "positions": [],
+ "orders": [
+  {
+   "cid": "tm1-20261204-SPY-S",
+   "sym": "SPY",
+   "side": "sell",
+   "type": "market",
+   "tif": "opg",
+   "qty": 17,
+   "filled": 0,
+   "status": "expired"
+  },
+  {
+   "cid": "tm1-20261204-SPY-S-R1",
+   "sym": "SPY",
+   "side": "sell",
+   "type": "market",
+   "tif": "day",
+   "qty": 17,
+   "filled": 17,
+   "status": "filled"
+  }
+ ],
+ "fills": [
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 1,
+   "price": 734.59,
+   "cid": "tm1-20261204-SPY-S-R1",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 734.6784,
+   "slipVsRefPct": -0.012,
+   "auctionPrice": 734.11,
+   "slipVsAuctionPct": 0.065,
+   "fallbackExit": true
+  },
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 5,
+   "price": 734.56,
+   "cid": "tm1-20261204-SPY-S-R1",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 734.6784,
+   "slipVsRefPct": -0.016,
+   "auctionPrice": 734.11,
+   "slipVsAuctionPct": 0.061,
+   "fallbackExit": true
+  },
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 8,
+   "price": 734.46,
+   "cid": "tm1-20261204-SPY-S-R1",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 734.6784,
+   "slipVsRefPct": -0.03,
+   "auctionPrice": 734.11,
+   "slipVsAuctionPct": 0.048,
+   "fallbackExit": true
+  },
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 2,
+   "price": 734.45,
+   "cid": "tm1-20261204-SPY-S-R1",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 734.6784,
+   "slipVsRefPct": -0.031,
+   "auctionPrice": 734.11,
+   "slipVsAuctionPct": 0.046,
+   "fallbackExit": true
+  },
+  {
+   "book": "TM1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 1,
+   "price": 734.74,
+   "cid": "tm1-20261204-SPY-S-R1",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 734.6784,
+   "slipVsRefPct": 0.008,
+   "auctionPrice": 734.11,
+   "slipVsAuctionPct": 0.086,
+   "fallbackExit": true
+  }
+ ],
+ "tradesClosedToday": 1,
+ "tradesClosedTotal": 2,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12325.4
+ }
+}

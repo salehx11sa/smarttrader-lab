@@ -1,0 +1,119 @@
+{
+ "player": "LEARN",
+ "name": "المتعلّم",
+ "date": "2026-12-04",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12830.87,
+ "cash": 9918.55,
+ "dayPnl": -37.49,
+ "totalPnl": -169.13,
+ "totalReturnPct": -1.301,
+ "drawdownPct": 1.3,
+ "maxDrawdownPct": 2.34,
+ "positions": [
+  {
+   "book": "LEARN.T1",
+   "sym": "SPY",
+   "qty": 3,
+   "avgCost": 778.78,
+   "close": 728.08,
+   "value": 2184.24,
+   "entryDate": "2026-10-12"
+  },
+  {
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "qty": 1,
+   "avgCost": 727.67,
+   "close": 728.08,
+   "value": 728.08,
+   "entryDate": "2026-12-04"
+  }
+ ],
+ "orders": [
+  {
+   "cid": "ln1-o1-20261204-SPY-S",
+   "sym": "SPY",
+   "side": "sell",
+   "type": "market",
+   "tif": "opg",
+   "qty": 1,
+   "filled": 0,
+   "status": "expired"
+  },
+  {
+   "cid": "ln1-o1-20261204-SPY-S-R1",
+   "sym": "SPY",
+   "side": "sell",
+   "type": "market",
+   "tif": "day",
+   "qty": 1,
+   "filled": 1,
+   "status": "filled"
+  },
+  {
+   "cid": "ln1-o1-20261204-SPY-B-r72772",
+   "sym": "SPY",
+   "side": "buy",
+   "type": "market",
+   "tif": "day",
+   "qty": 1,
+   "filled": 1,
+   "status": "filled"
+  }
+ ],
+ "fills": [
+  {
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 1,
+   "price": 734.58,
+   "cid": "ln1-o1-20261204-SPY-S-R1",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 734.6784,
+   "slipVsRefPct": -0.013,
+   "auctionPrice": 734.11,
+   "slipVsAuctionPct": 0.064,
+   "fallbackExit": true
+  },
+  {
+   "book": "LEARN.O1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 1,
+   "price": 727.67,
+   "cid": "ln1-o1-20261204-SPY-B-r72772",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 727.72,
+   "slipVsRefPct": -0.007,
+   "auctionPrice": 728.08,
+   "slipVsAuctionPct": -0.056,
+   "closeBuy": true,
+   "measure": "slipVsRefPct = التنفيذ مقابل سعر ما قبل الإرسال • slipVsAuctionPct = مقابل الإغلاق الرسمي (يشمل حركة السوق بين وقت الإرسال الفعلي والإغلاق، ليس كله انزلاقًا)"
+  }
+ ],
+ "tradesClosedToday": 1,
+ "tradesClosedTotal": 45,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12325.4
+ },
+ "learnWeights": {
+  "S1": 0.3125,
+  "T1": 0.125,
+  "TM1": 0.25,
+  "O1": 0.1875,
+  "CHEAP": 0.125
+ },
+ "learnBudgets": {
+  "S1": 4016.72,
+  "T1": 1606.69,
+  "TM1": 3213.38,
+  "O1": 2410.03,
+  "CHEAP": 1606.69
+ }
+}

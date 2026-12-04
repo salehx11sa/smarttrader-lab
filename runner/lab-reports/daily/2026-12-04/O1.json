@@ -1,0 +1,49 @@
+{
+ "player": "O1",
+ "name": "الليلي",
+ "date": "2026-12-04",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12725.14,
+ "cash": 12725.14,
+ "dayPnl": -47.2,
+ "totalPnl": -274.86,
+ "totalReturnPct": -2.114,
+ "drawdownPct": 2.42,
+ "maxDrawdownPct": 2.42,
+ "positions": [],
+ "orders": [
+  {
+   "cid": "o1-20261204-SPY-S",
+   "sym": "SPY",
+   "side": "sell",
+   "type": "market",
+   "tif": "opg",
+   "qty": 8,
+   "filled": 8,
+   "status": "filled"
+  }
+ ],
+ "fills": [
+  {
+   "book": "O1",
+   "sym": "SPY",
+   "side": "sell",
+   "qty": 8,
+   "price": 733.28,
+   "cid": "o1-20261204-SPY-S",
+   "kind": "fill",
+   "tif": "opg",
+   "expectedRef": null,
+   "slipVsRefPct": null,
+   "auctionPrice": 734.11,
+   "slipVsAuctionPct": -0.113
+  }
+ ],
+ "tradesClosedToday": 1,
+ "tradesClosedTotal": 26,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12325.4
+ }
+}
