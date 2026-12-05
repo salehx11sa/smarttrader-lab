@@ -1,7 +1,7 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-04T23:42:35.899Z",
+ "at": "2026-12-05T01:12:34.837Z",
  "cmd": "lab-overnight",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
@@ -9,7 +9,10 @@
  "daysElapsed": 42,
  "trading": true,
  "halt": false,
- "entryGates": null,
+ "entryGates": {
+  "ok": true,
+  "why": []
+ },
  "flags": [],
  "players": [
   {
@@ -38,7 +41,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12325.4,
-   "equityNow": 12278.24,
+   "equityNow": 12325.4,
    "totalReturnPct": -5.189,
    "maxDrawdownPct": 10.35,
    "drawdownPct": 5.69,
@@ -80,7 +83,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12299.02,
-   "equityNow": 12252.82,
+   "equityNow": 12299.02,
    "totalReturnPct": -5.392,
    "maxDrawdownPct": 10.2,
    "drawdownPct": 5.8,
@@ -164,7 +167,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12830.87,
-   "equityNow": 12818.55,
+   "equityNow": 12830.87,
    "totalReturnPct": -1.301,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 1.3,
