@@ -1,0 +1,23 @@
+{
+ "player": "TM1",
+ "name": "الموسمي",
+ "date": "2026-12-07",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 13047.62,
+ "cash": 13047.62,
+ "dayPnl": 0,
+ "totalPnl": 47.62,
+ "totalReturnPct": 0.366,
+ "drawdownPct": 0.6,
+ "maxDrawdownPct": 0.7,
+ "positions": [],
+ "orders": [],
+ "fills": [],
+ "tradesClosedToday": 0,
+ "tradesClosedTotal": 2,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12208.76
+ }
+}

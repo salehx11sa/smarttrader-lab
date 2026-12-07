@@ -1,0 +1,77 @@
+{
+ "player": "O1",
+ "name": "الليلي",
+ "date": "2026-12-07",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12728.74,
+ "cash": 6959.62,
+ "dayPnl": 3.6,
+ "totalPnl": -271.26,
+ "totalReturnPct": -2.087,
+ "drawdownPct": 2.39,
+ "maxDrawdownPct": 2.42,
+ "positions": [
+  {
+   "book": "O1",
+   "sym": "SPY",
+   "qty": 8,
+   "avgCost": 720.69,
+   "close": 721.14,
+   "value": 5769.12,
+   "entryDate": "2026-12-07"
+  }
+ ],
+ "orders": [
+  {
+   "cid": "o1-20261207-SPY-B-r72066",
+   "sym": "SPY",
+   "side": "buy",
+   "type": "market",
+   "tif": "day",
+   "qty": 8,
+   "filled": 8,
+   "status": "filled"
+  }
+ ],
+ "fills": [
+  {
+   "book": "O1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 1,
+   "price": 720.69,
+   "cid": "o1-20261207-SPY-B-r72066",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 720.66,
+   "slipVsRefPct": 0.004,
+   "auctionPrice": 721.14,
+   "slipVsAuctionPct": -0.062,
+   "closeBuy": true,
+   "measure": "slipVsRefPct = التنفيذ مقابل سعر ما قبل الإرسال • slipVsAuctionPct = مقابل الإغلاق الرسمي (يشمل حركة السوق بين وقت الإرسال الفعلي والإغلاق، ليس كله انزلاقًا)"
+  },
+  {
+   "book": "O1",
+   "sym": "SPY",
+   "side": "buy",
+   "qty": 7,
+   "price": 720.69,
+   "cid": "o1-20261207-SPY-B-r72066",
+   "kind": "fill",
+   "tif": "day",
+   "expectedRef": 720.66,
+   "slipVsRefPct": 0.004,
+   "auctionPrice": 721.14,
+   "slipVsAuctionPct": -0.062,
+   "closeBuy": true,
+   "measure": "slipVsRefPct = التنفيذ مقابل سعر ما قبل الإرسال • slipVsAuctionPct = مقابل الإغلاق الرسمي (يشمل حركة السوق بين وقت الإرسال الفعلي والإغلاق، ليس كله انزلاقًا)"
+  }
+ ],
+ "tradesClosedToday": 0,
+ "tradesClosedTotal": 26,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12208.76
+ }
+}
