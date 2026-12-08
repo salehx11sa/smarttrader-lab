@@ -1,7 +1,7 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-08T19:12:00.374Z",
+ "at": "2026-12-08T20:40:59.004Z",
  "cmd": "lab-postopen",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
@@ -9,7 +9,10 @@
  "daysElapsed": 43,
  "trading": true,
  "halt": false,
- "entryGates": null,
+ "entryGates": {
+  "ok": true,
+  "why": []
+ },
  "flags": [],
  "players": [
   {
@@ -38,7 +41,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12208.76,
-   "equityNow": 12261.86,
+   "equityNow": 12271.4,
    "totalReturnPct": -6.086,
    "maxDrawdownPct": 10.35,
    "drawdownPct": 6.59,
@@ -80,7 +83,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12194.92,
-   "equityNow": 12243.07,
+   "equityNow": 12251.62,
    "totalReturnPct": -6.193,
    "maxDrawdownPct": 10.2,
    "drawdownPct": 6.6,
@@ -164,7 +167,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12806.68,
-   "equityNow": 12819.13,
+   "equityNow": 12820.84,
    "totalReturnPct": -1.487,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 1.49,
@@ -225,7 +228,7 @@
  },
  "fallbackExits": [
   {
-   "at": "2026-12-08T19:12:00.356Z",
+   "at": "2026-12-08T20:40:58.440Z",
    "book": "O1",
    "sym": "SPY",
    "origCid": "o1-20261208-SPY-S",
@@ -239,7 +242,7 @@
    "fallbackFilled": 8
   },
   {
-   "at": "2026-12-08T19:12:00.356Z",
+   "at": "2026-12-08T20:40:58.440Z",
    "book": "LEARN.O1",
    "sym": "SPY",
    "origCid": "ln1-o1-20261208-SPY-S",
