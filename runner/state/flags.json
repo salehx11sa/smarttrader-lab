@@ -1,5 +1,21 @@
 {
- "active": [],
+ "active": [
+  {
+   "id": "labrecon-2026-12-09-SPY",
+   "kind": "lab-recon-mismatch",
+   "at": "2026-12-09T14:37:02.454Z",
+   "detail": {
+    "SPY": {
+     "lab": 19,
+     "baseline": 0,
+     "broker": 18
+    },
+    "_why": [
+     "SPY: الفرق -1 خارج حد الدليل [0، 4]"
+    ]
+   }
+  }
+ ],
  "cleared": [
   {
    "id": "labrecon-2026-10-15-SPY",
