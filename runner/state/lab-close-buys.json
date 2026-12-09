@@ -2244,6 +2244,21 @@
      "REF2: REF2: مستثمر بالكامل (النقد أقل من سهم واحد)"
     ]
    }
+  ],
+  "2026-12-09": [
+   {
+    "at": "2026-12-09T20:40:59.577Z",
+    "intents": 0,
+    "sent": 0,
+    "gates": [
+     "أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+    ],
+    "skipped": [
+     "O1: بوابات الدخول: أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY",
+     "LEARN.O1: بوابات الدخول: أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY",
+     "REF2: بوابات الدخول: أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+    ]
+   }
   ]
  },
  "corrections": [
