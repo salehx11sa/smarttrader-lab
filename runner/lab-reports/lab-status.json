@@ -1,7 +1,7 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-11T03:21:41.506Z",
+ "at": "2026-12-11T06:47:51.075Z",
  "cmd": "lab-overnight",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
@@ -49,7 +49,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 11917.88,
-   "equityNow": 11867.66,
+   "equityNow": 11882.06,
    "totalReturnPct": -8.324,
    "maxDrawdownPct": 10.35,
    "drawdownPct": 8.81,
@@ -91,7 +91,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 11930.32,
-   "equityNow": 11887.42,
+   "equityNow": 11901.07,
    "totalReturnPct": -8.228,
    "maxDrawdownPct": 10.2,
    "drawdownPct": 8.62,
@@ -175,7 +175,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12756.47,
-   "equityNow": 12747.89,
+   "equityNow": 12750.62,
    "totalReturnPct": -1.873,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 1.87,
@@ -371,7 +371,7 @@
  },
  "settlement": {
   "proven": true,
-  "settledCash": 66308.78
+  "settledCash": 72821.94
  },
  "crossesTotal": 6,
  "crossLedger": {
