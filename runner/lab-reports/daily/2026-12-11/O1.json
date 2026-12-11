@@ -1,0 +1,23 @@
+{
+ "player": "O1",
+ "name": "الليلي",
+ "date": "2026-12-11",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12740.32,
+ "cash": 12740.32,
+ "dayPnl": 0,
+ "totalPnl": -259.68,
+ "totalReturnPct": -1.998,
+ "drawdownPct": 2.31,
+ "maxDrawdownPct": 2.42,
+ "positions": [],
+ "orders": [],
+ "fills": [],
+ "tradesClosedToday": 0,
+ "tradesClosedTotal": 28,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 11948.48
+ }
+}
