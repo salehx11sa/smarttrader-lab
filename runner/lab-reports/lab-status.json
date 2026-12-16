@@ -1,8 +1,8 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-16T14:34:37.309Z",
- "cmd": "lab-status",
+ "at": "2026-12-16T14:37:06.987Z",
+ "cmd": "lab-postopen",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
  "lastCompletedDay": "2026-12-15",
@@ -44,7 +44,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 11671.1,
-   "equityNow": 11721.5,
+   "equityNow": 11713.76,
    "totalReturnPct": -10.222,
    "maxDrawdownPct": 10.7,
    "drawdownPct": 10.7,
@@ -86,7 +86,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 11706.37,
-   "equityNow": 11754.37,
+   "equityNow": 11747.92,
    "totalReturnPct": -9.951,
    "maxDrawdownPct": 10.34,
    "drawdownPct": 10.34,
@@ -170,7 +170,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12711.68,
-   "equityNow": 12721.28,
+   "equityNow": 12719.99,
    "totalReturnPct": -2.218,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 2.22,
@@ -229,7 +229,7 @@
   },
   "note": "الحَكَم القديم (opg) متقاعد؛ سجله محفوظ كما هو"
  },
- "fallbackExits": null,
+ "fallbackExits": [],
  "refH": {
   "id": "REF-H",
   "label": "REF-H (افتراضي، حسابي فقط)",
@@ -448,7 +448,13 @@
   ],
   "note": "protection-sla-breach يمنع دخول OPG الجديد لـS1 وCHEAP وLEARN.S1 وLEARN.CHEAP فقط؛ الحماية والخروج مستمران وبقية الدفاتر لا تتأثر. يُرفع بـlab-clear-flags فقط."
  },
- "protectPass": null,
+ "protectPass": {
+  "status": "complete",
+  "rounds": 1,
+  "exits": [],
+  "failed": [],
+  "note": "خروج الحماية يُتتبع حتى التعبئة؛ لا يُعد منتهيًا قبل زوال الكمية"
+ },
  "reconPending": {
   "active": [],
   "resolvedCount": 1
