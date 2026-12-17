@@ -1,20 +1,15 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-17T20:51:07.306Z",
- "cmd": "lab-postopen",
+ "at": "2026-12-17T21:24:49.420Z",
+ "cmd": "lab-overnight",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
- "lastCompletedDay": "2026-12-16",
- "daysElapsed": 50,
+ "lastCompletedDay": "2026-12-17",
+ "daysElapsed": 51,
  "trading": true,
  "halt": false,
- "entryGates": {
-  "ok": false,
-  "why": [
-   "أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
-  ]
- },
+ "entryGates": null,
  "flags": [
   {
    "id": "labrecon-2026-12-09-SPY",
@@ -40,7 +35,7 @@
     "returnPct": 0,
     "maxDrawdownPct": 0
    },
-   "vsRefPct": 9.603,
+   "vsRefPct": 6.689,
    "verdictSoFar": "متقاعد منذ 2026-10-12",
    "comparisonSuspended": false
   },
@@ -48,17 +43,17 @@
    "id": "REF2",
    "name": "الحَكَم",
    "retired": null,
-   "equityClose": 11793.68,
-   "equityNow": 12134.96,
-   "totalReturnPct": -9.279,
+   "equityClose": 12173.84,
+   "equityNow": 12163.04,
+   "totalReturnPct": -6.355,
    "maxDrawdownPct": 10.7,
-   "drawdownPct": 9.76,
+   "drawdownPct": 6.85,
    "tradesClosed": 0,
    "killed": null,
    "sinceT0": {
     "t0": "2026-10-15",
-    "index": 90.397,
-    "returnPct": -9.603,
+    "index": 93.311,
+    "returnPct": -6.689,
     "maxDrawdownPct": 10.7
    },
    "vsRefPct": 0,
@@ -82,7 +77,7 @@
     "returnPct": -0.206,
     "maxDrawdownPct": 0.21
    },
-   "vsRefPct": 9.397,
+   "vsRefPct": 6.483,
    "verdictSoFar": "صفقات أقل من 20 — لا حكم بعد",
    "comparisonSuspended": false
   },
@@ -90,20 +85,20 @@
    "id": "T1",
    "name": "الصبور",
    "retired": null,
-   "equityClose": 11820.07,
-   "equityNow": 12128.02,
-   "totalReturnPct": -9.076,
+   "equityClose": 12164.92,
+   "equityNow": 12153.37,
+   "totalReturnPct": -6.424,
    "maxDrawdownPct": 10.34,
-   "drawdownPct": 9.47,
+   "drawdownPct": 6.83,
    "tradesClosed": 0,
    "killed": null,
    "sinceT0": {
     "t0": "2026-10-15",
-    "index": 91.242,
-    "returnPct": -8.758,
+    "index": 93.904,
+    "returnPct": -6.096,
     "maxDrawdownPct": 9.77
    },
-   "vsRefPct": 0.844,
+   "vsRefPct": 0.592,
    "verdictSoFar": "صفقات أقل من 20 — لا حكم بعد",
    "comparisonSuspended": false
   },
@@ -124,7 +119,7 @@
     "returnPct": 0.366,
     "maxDrawdownPct": 0.7
    },
-   "vsRefPct": 9.969,
+   "vsRefPct": 7.055,
    "verdictSoFar": "صفقات أقل من 20 — لا حكم بعد",
    "comparisonSuspended": false
   },
@@ -145,7 +140,7 @@
     "returnPct": -1.926,
     "maxDrawdownPct": 2.42
    },
-   "vsRefPct": 7.677,
+   "vsRefPct": 4.763,
    "verdictSoFar": "يتفوق على الحكَم حتى الآن",
    "comparisonSuspended": false
   },
@@ -166,7 +161,7 @@
     "returnPct": 0,
     "maxDrawdownPct": 0
    },
-   "vsRefPct": 9.603,
+   "vsRefPct": 6.689,
    "verdictSoFar": "صفقات أقل من 20 — لا حكم بعد",
    "comparisonSuspended": false
   },
@@ -174,27 +169,27 @@
    "id": "LEARN",
    "name": "المتعلّم",
    "retired": null,
-   "equityClose": 12734.42,
-   "equityNow": 12796.01,
-   "totalReturnPct": -2.043,
+   "equityClose": 12803.39,
+   "equityNow": 12801.08,
+   "totalReturnPct": -1.512,
    "maxDrawdownPct": 2.34,
-   "drawdownPct": 2.04,
+   "drawdownPct": 1.51,
    "tradesClosed": 48,
    "killed": null,
    "sinceT0": {
     "t0": "2026-10-15",
-    "index": 98.398,
-    "returnPct": -1.602,
+    "index": 98.931,
+    "returnPct": -1.069,
     "maxDrawdownPct": 1.9
    },
-   "vsRefPct": 8,
+   "vsRefPct": 5.619,
    "verdictSoFar": "يتفوق على الحكَم حتى الآن",
    "comparisonSuspended": false
   }
  ],
  "ref": {
   "id": "REF2",
-  "totalReturnPct": -9.279,
+  "totalReturnPct": -6.355,
   "maxDrawdownPct": 10.7,
   "investment": {
    "full": true,
@@ -234,7 +229,7 @@
   },
   "note": "الحَكَم القديم (opg) متقاعد؛ سجله محفوظ كما هو"
  },
- "fallbackExits": [],
+ "fallbackExits": null,
  "refH": {
   "id": "REF-H",
   "label": "REF-H (افتراضي، حسابي فقط)",
@@ -244,21 +239,21 @@
   "note": "مرجع مساعد افتراضي: لا يرسل أوامر ولا يحل محل الحَكَم ولا يدخل في حكم «يتفوق/لا يتفوق». 13,000 دولار في VOO بافتتاح أول يوم تداول للمختبر، بقاعدة كمية الحَكَم نفسها.",
   "omitted": false,
   "startDate": "2026-10-07",
-  "lastDay": "2026-12-16",
+  "lastDay": "2026-12-17",
   "openPx": 713.06,
   "refPx": 716.2,
   "qty": 17,
   "cash": 877.98,
-  "equity": 11755.09,
-  "totalReturnPct": -9.576,
+  "equity": 12114.13,
+  "totalReturnPct": -6.814,
   "maxDrawdownPct": 10.76,
   "vsPlayersPct": {
-   "S1": 9.297,
-   "T1": 0.5,
-   "TM1": 9.942,
-   "O1": 7.578,
-   "CHEAP": 9.094,
-   "LEARN": 7.533
+   "S1": 6.535,
+   "T1": 0.39,
+   "TM1": 7.18,
+   "O1": 4.816,
+   "CHEAP": 6.332,
+   "LEARN": 5.302
   }
  },
  "learn": {
@@ -335,13 +330,13 @@
  "shadows": [
   {
    "id": "S1-h5",
-   "totalReturnPct": -3.807,
+   "totalReturnPct": -2.925,
    "maxDrawdownPct": 5.467,
    "tradesClosed": 58
   },
   {
    "id": "S1-h15",
-   "totalReturnPct": -2.231,
+   "totalReturnPct": -1.929,
    "maxDrawdownPct": 4.571,
    "tradesClosed": 47
   },
@@ -353,13 +348,13 @@
   },
   {
    "id": "T1-sma12",
-   "totalReturnPct": -8.278,
+   "totalReturnPct": -5.271,
    "maxDrawdownPct": 10.134,
    "tradesClosed": 0
   },
   {
    "id": "CHEAP-rsi5",
-   "totalReturnPct": -0.002,
+   "totalReturnPct": 0.906,
    "maxDrawdownPct": 3.866,
    "tradesClosed": 35
   }
@@ -453,13 +448,7 @@
   ],
   "note": "protection-sla-breach يمنع دخول OPG الجديد لـS1 وCHEAP وLEARN.S1 وLEARN.CHEAP فقط؛ الحماية والخروج مستمران وبقية الدفاتر لا تتأثر. يُرفع بـlab-clear-flags فقط."
  },
- "protectPass": {
-  "status": "complete",
-  "rounds": 1,
-  "exits": [],
-  "failed": [],
-  "note": "خروج الحماية يُتتبع حتى التعبئة؛ لا يُعد منتهيًا قبل زوال الكمية"
- },
+ "protectPass": null,
  "reconPending": {
   "active": [],
   "resolvedCount": 1

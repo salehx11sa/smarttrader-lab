@@ -1,0 +1,33 @@
+{
+ "player": "T1",
+ "name": "الصبور",
+ "date": "2026-12-17",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12164.92,
+ "cash": 1377.82,
+ "dayPnl": 344.85,
+ "totalPnl": -835.08,
+ "totalReturnPct": -6.424,
+ "drawdownPct": 6.83,
+ "maxDrawdownPct": 10.34,
+ "positions": [
+  {
+   "book": "T1",
+   "sym": "SPY",
+   "qty": 15,
+   "avgCost": 774.812,
+   "close": 719.14,
+   "value": 10787.1,
+   "entryDate": "2026-10-08"
+  }
+ ],
+ "orders": [],
+ "fills": [],
+ "tradesClosedToday": 0,
+ "tradesClosedTotal": 0,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12173.84
+ }
+}
