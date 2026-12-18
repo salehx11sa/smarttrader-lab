@@ -1,0 +1,33 @@
+{
+ "player": "REF2",
+ "name": "الحَكَم",
+ "date": "2026-12-18",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12349.34,
+ "cash": 276.74,
+ "dayPnl": 175.5,
+ "totalPnl": -650.66,
+ "totalReturnPct": -5.005,
+ "drawdownPct": 5.51,
+ "maxDrawdownPct": 10.7,
+ "positions": [
+  {
+   "book": "REF2",
+   "sym": "VOO",
+   "qty": 18,
+   "avgCost": 706.8478,
+   "close": 670.7,
+   "value": 12072.6,
+   "entryDate": "2026-10-14"
+  }
+ ],
+ "orders": [],
+ "fills": [],
+ "tradesClosedToday": 0,
+ "tradesClosedTotal": 0,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12349.34
+ }
+}
