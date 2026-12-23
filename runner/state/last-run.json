@@ -1,7 +1,7 @@
 {
- "runId": "51441412620",
- "runNumber": 1579,
+ "runId": "51443920230",
+ "runNumber": 1580,
  "runAttempt": 1,
- "cmd": "lab-overnight",
- "at": "2026-12-23T21:24:04.533Z"
+ "cmd": "lab-status",
+ "at": "2026-12-23T21:37:26.776Z"
 }
