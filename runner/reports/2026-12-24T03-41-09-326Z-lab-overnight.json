@@ -1,0 +1,780 @@
+{
+ "tool": "SmartTrader-PaperLab",
+ "version": "lab-0.12b",
+ "rulesVersion": "lab-0.4",
+ "at": "2026-12-24T03:40:15.990Z",
+ "cmd": "lab-overnight",
+ "trading": true,
+ "entries": true,
+ "halt": false,
+ "runnerMode": "lab",
+ "labStart": "2026-10-07",
+ "labEnd": "2027-01-07",
+ "approvedPath": {
+  "approved": "github-actions",
+  "thisRun": "github-actions",
+  "ok": true
+ },
+ "steps": [
+  "lab-overnight: 0 أمر/تحقق، 0 تقاطع داخلي، ليوم 2026-12-24"
+ ],
+ "warnings": [],
+ "errors": [],
+ "orders": [],
+ "wouldSend": [],
+ "intents": [],
+ "crossesCreated": [],
+ "skipped": [
+  {
+   "book": "REF",
+   "why": "متقاعد منذ 2026-10-12 (حل محله REF2 بأمر إغلاق)"
+  },
+  {
+   "book": "S1",
+   "why": "بوابات الدخول: أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+  },
+  {
+   "book": "CHEAP",
+   "why": "بوابات الدخول: أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+  },
+  {
+   "book": "LEARN.S1",
+   "why": "بوابات الدخول: أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+  },
+  {
+   "book": "LEARN.CHEAP",
+   "why": "بوابات الدخول: أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+  }
+ ],
+ "runEnv": {
+  "path": "github-actions",
+  "githubRunId": "51502340894",
+  "githubRunAttempt": "1",
+  "githubWorkflow": "smarttrader-lab",
+  "githubEvent": "schedule",
+  "githubRepository": "salehx11sa/smarttrader-lab",
+  "githubRunNumber": "1587",
+  "githubSchedule": "41 23 * * 1-5",
+  "triggerSource": null,
+  "triggerEntryLock": null,
+  "entryLock": null,
+  "startedAt": "2026-12-24T03:40:15.990Z"
+ },
+ "account": {
+  "paper": true,
+  "masked": "****LZPM",
+  "status": "ACTIVE",
+  "cash": "72821.94",
+  "equity": "98230.92",
+  "clock": {
+   "is_open": false,
+   "next_close": "2026-12-24T13:00:00-05:00",
+   "next_open": "2026-12-24T09:30:00-05:00",
+   "timestamp": "2026-12-23T22:40:16.256737683-05:00"
+  }
+ },
+ "window": {
+  "nyNow": "2026-12-23 22:40",
+  "target": "2026-12-24",
+  "prev": "2026-12-23",
+  "inWindow": true,
+  "late": false,
+  "preWindow": false,
+  "why": null,
+  "sendFrom": "2026-12-23 19:05",
+  "sendUntil": "2026-12-24 09:15",
+  "note": "إرسال OPG من 19:05 حتى 09:15 نيويورك فقط: Alpaca ترفض OPG بين 09:28 و19:00 وتصف ما بعد 19:00 لمزاد الافتتاح التالي (الوثائق الرسمية)"
+ },
+ "crossLedger": {
+  "ok": true,
+  "state": "valid",
+  "rows": 6,
+  "format": "chain",
+  "why": null,
+  "proof": null,
+  "files": {
+   "ledger": true,
+   "backup": true,
+   "anchor": true
+  },
+  "anchor": {
+   "count": 6,
+   "head": "784104ab4ad9"
+  },
+  "evidence": null,
+  "warn": null
+ },
+ "crossLedgerInitial": {
+  "ok": true,
+  "state": "valid",
+  "rows": 6,
+  "format": "chain",
+  "why": null,
+  "proof": null,
+  "files": {
+   "ledger": true,
+   "backup": true,
+   "anchor": true
+  },
+  "anchor": {
+   "count": 6,
+   "head": "784104ab4ad9"
+  },
+  "evidence": null,
+  "warn": null
+ },
+ "feedUsed": "sip",
+ "legacy": {
+  "effectiveBaseline": {
+   "AMD": 0,
+   "CAT": 0,
+   "MSFT": 0,
+   "NVDA": 0
+  },
+  "sold": {
+   "CAT": 1,
+   "AMD": 1,
+   "NVDA": 3,
+   "MSFT": 3
+  },
+  "invalid": {},
+  "documentedOrders": 4,
+  "documentedFills": 5
+ },
+ "recon": {
+  "rows": [
+   {
+    "sym": "AMD",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "CAT",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "CNH",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "DFTX",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "DNTH",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "GRND",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "HELP",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "LAC",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "MDXG",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "MFA",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "MSFT",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "NVDA",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "NXH",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "QUBT",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "SPY",
+    "lab": 18,
+    "baseline": 0,
+    "broker": 18,
+    "diff": 0
+   },
+   {
+    "sym": "VEEE",
+    "lab": 0,
+    "baseline": 0,
+    "broker": 0,
+    "diff": 0
+   },
+   {
+    "sym": "VOO",
+    "lab": 18,
+    "baseline": 0,
+    "broker": 18,
+    "diff": 0
+   }
+  ],
+  "ok": true,
+  "labMismatch": {},
+  "unexplainedForeign": [],
+  "baselineDrift": [],
+  "baselineDeficit": []
+ },
+ "foreignActivity": {
+  "ordersToday": [],
+  "openBuys": [],
+  "fillsToday": [],
+  "unknownFillsToday": [],
+  "legacyExcusedToday": [],
+  "any": false
+ },
+ "settlement": {
+  "proven": true,
+  "settledCash": 72821.94,
+  "cash": 72821.94,
+  "unsettledProceeds": 0,
+  "reasons": [],
+  "pendingReserveAll": 0
+ },
+ "universes": {
+  "U-LIQ": {
+   "ok": true,
+   "stats": {
+    "withBars": 2661,
+    "stale": 54,
+    "eligible": 1891,
+    "signals": 13,
+    "lastDay": "2026-12-23"
+   },
+   "top": [
+    {
+     "sym": "AGL",
+     "rank": -4.027253316397349,
+     "close": 88.52,
+     "atr": 7.74569452460465,
+     "rsi2": 4.027
+    },
+    {
+     "sym": "VOR",
+     "rank": -4.306833392488201,
+     "close": 19.9,
+     "atr": 1.4604809449650966,
+     "rsi2": 4.307
+    },
+    {
+     "sym": "CROX",
+     "rank": -6.173309266282104,
+     "close": 141.865,
+     "atr": 5.141190359169491,
+     "rsi2": 6.173
+    },
+    {
+     "sym": "FCN",
+     "rank": -6.324409071527086,
+     "close": 205.61,
+     "atr": 5.028700913880161,
+     "rsi2": 6.324
+    },
+    {
+     "sym": "CLX",
+     "rank": -6.968901777732697,
+     "close": 103.7,
+     "atr": 3.0461068780075644,
+     "rsi2": 6.969
+    },
+    {
+     "sym": "CALY",
+     "rank": -7.027332421407451,
+     "close": 16.81,
+     "atr": 0.6126935791589457,
+     "rsi2": 7.027
+    },
+    {
+     "sym": "XNCR",
+     "rank": -7.783977755188289,
+     "close": 35.98,
+     "atr": 2.0904281843204457,
+     "rsi2": 7.784
+    },
+    {
+     "sym": "PSN",
+     "rank": -8.40910048465031,
+     "close": 55.8,
+     "atr": 1.9374088104419704,
+     "rsi2": 8.409
+    }
+   ]
+  },
+  "U-LOW": {
+   "ok": true,
+   "stats": {
+    "withBars": 2343,
+    "stale": 97,
+    "eligible": 702,
+    "signals": 36,
+    "lastDay": "2026-12-23"
+   },
+   "top": [
+    {
+     "sym": "TOP",
+     "rank": -0.7019652599938979,
+     "close": 8.67,
+     "atr": 1.6389428299819517,
+     "rsi2": 0.702
+    },
+    {
+     "sym": "AKAN",
+     "rank": -2.3146553494935347,
+     "close": 1.02,
+     "atr": 0.54520945400158,
+     "rsi2": 2.315
+    },
+    {
+     "sym": "ARVN",
+     "rank": -2.7109950298207792,
+     "close": 6.23,
+     "atr": 0.4458552250342331,
+     "rsi2": 2.711
+    },
+    {
+     "sym": "FCEL",
+     "rank": -2.9335408850749616,
+     "close": 6.16,
+     "atr": 0.8598369101930032,
+     "rsi2": 2.934
+    },
+    {
+     "sym": "FOSL",
+     "rank": -3.077564475683687,
+     "close": 7.6,
+     "atr": 0.5973980748166604,
+     "rsi2": 3.078
+    },
+    {
+     "sym": "CGEM",
+     "rank": -3.078681718582132,
+     "close": 7.42,
+     "atr": 0.93662258010436,
+     "rsi2": 3.079
+    },
+    {
+     "sym": "VEEA",
+     "rank": -3.093241539820923,
+     "close": 2.23,
+     "atr": 0.7644074102927588,
+     "rsi2": 3.093
+    },
+    {
+     "sym": "CPRI",
+     "rank": -3.2498503054976595,
+     "close": 13.76,
+     "atr": 0.8319786869571942,
+     "rsi2": 3.25
+    }
+   ]
+  }
+ },
+ "continuity": {
+  "tool": "state_guard 7.2.19-dev",
+  "runId": "51502340894",
+  "runNumber": 1587,
+  "runAttempt": 1,
+  "at": "2026-12-24T03:40:14.467Z",
+  "anchor": {
+   "runId": "51499363005",
+   "runNumber": 1586,
+   "runAttempt": 1,
+   "at": "2026-12-24T03:20:53Z",
+   "cmd": "lab-overnight",
+   "runOutcome": "success",
+   "incomplete": false,
+   "openSaveIncidents": 0,
+   "pairVerified": true,
+   "anchorSchema": 2,
+   "runnerExit": 0,
+   "lastPair": "ok",
+   "problems": []
+  },
+  "checked": [],
+  "lost": [],
+  "recovered": [],
+  "unresolved": [],
+  "ok": true,
+  "reason": "لا تشغيل سابق فقد حالته"
+ },
+ "saveIncidents": {
+  "open": [],
+  "errors": []
+ },
+ "runPair": {
+  "status": "ok",
+  "problems": []
+ },
+ "freeze": {
+  "ok": true,
+  "changed": [],
+  "labVersion": "lab-0.4",
+  "why": null
+ },
+ "entryGates": {
+  "ok": false,
+  "why": [
+   "أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+  ]
+ },
+ "players": {
+  "REF": {
+   "equityNow": 13000,
+   "killed": null,
+   "maxDrawdownPct": 0,
+   "tradesClosed": 0
+  },
+  "REF2": {
+   "equityNow": 12447.62,
+   "killed": null,
+   "maxDrawdownPct": 10.7,
+   "tradesClosed": 0
+  },
+  "S1": {
+   "equityNow": 12963.76,
+   "killed": null,
+   "maxDrawdownPct": 0.72,
+   "tradesClosed": 4
+  },
+  "T1": {
+   "equityNow": 12409.57,
+   "killed": null,
+   "maxDrawdownPct": 10.34,
+   "tradesClosed": 0
+  },
+  "TM1": {
+   "equityNow": 13047.62,
+   "killed": null,
+   "maxDrawdownPct": 0.7,
+   "tradesClosed": 2
+  },
+  "O1": {
+   "equityNow": 12740.32,
+   "killed": null,
+   "maxDrawdownPct": 2.42,
+   "tradesClosed": 28
+  },
+  "CHEAP": {
+   "equityNow": 12937.28,
+   "killed": null,
+   "maxDrawdownPct": 0.49,
+   "tradesClosed": 2
+  },
+  "LEARN": {
+   "equityNow": 12852.32,
+   "killed": null,
+   "maxDrawdownPct": 2.34,
+   "tradesClosed": 48
+  }
+ },
+ "learn": {
+  "weights": {
+   "S1": 0.3125,
+   "T1": 0.125,
+   "TM1": 0.25,
+   "O1": 0.1875,
+   "CHEAP": 0.125
+  },
+  "budgets": {
+   "S1": 4016.72,
+   "T1": 1606.69,
+   "TM1": 3213.38,
+   "O1": 2410.03,
+   "CHEAP": 1606.69
+  },
+  "equityBase": 12853.52
+ },
+ "playerCash": {
+  "REF": {
+   "cash": 13000,
+   "unsettledProceeds": 0,
+   "settledCash": 13000,
+   "pendingReserve": 0,
+   "spendable": 13000,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 13000,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  },
+  "REF2": {
+   "cash": 276.74,
+   "unsettledProceeds": 0,
+   "settledCash": 276.74,
+   "pendingReserve": 0,
+   "spendable": 276.74,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 276.74,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  },
+  "S1": {
+   "cash": 12963.76,
+   "unsettledProceeds": 0,
+   "settledCash": 12963.76,
+   "pendingReserve": 0,
+   "spendable": 12963.76,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 12963.76,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  },
+  "T1": {
+   "cash": 1377.82,
+   "unsettledProceeds": 0,
+   "settledCash": 1377.82,
+   "pendingReserve": 0,
+   "spendable": 1377.82,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 1377.82,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  },
+  "TM1": {
+   "cash": 13047.62,
+   "unsettledProceeds": 0,
+   "settledCash": 13047.62,
+   "pendingReserve": 0,
+   "spendable": 13047.62,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 13047.62,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  },
+  "O1": {
+   "cash": 12740.32,
+   "unsettledProceeds": 0,
+   "settledCash": 12740.32,
+   "pendingReserve": 0,
+   "spendable": 12740.32,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 12740.32,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  },
+  "CHEAP": {
+   "cash": 12937.28,
+   "unsettledProceeds": 0,
+   "settledCash": 12937.28,
+   "pendingReserve": 0,
+   "spendable": 12937.28,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 12937.28,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  },
+  "LEARN": {
+   "cash": 10645.97,
+   "unsettledProceeds": 0,
+   "settledCash": 10645.97,
+   "pendingReserve": 0,
+   "spendable": 10645.97,
+   "unknownPending": [],
+   "unsettled": [],
+   "proof": {
+    "proven": true,
+    "settledCash": 10645.97,
+    "reasons": [],
+    "agreesWithBook": true
+   },
+   "proven": true
+  }
+ },
+ "protectBlocks": [],
+ "protectSla": {
+  "enabled": true,
+  "flag": "protection-sla-breach",
+  "active": true,
+  "corrupt": false,
+  "blocksNewEntriesFor": [
+   "S1",
+   "CHEAP",
+   "LEARN.S1",
+   "LEARN.CHEAP"
+  ],
+  "books": [
+   "S1",
+   "CHEAP",
+   "LEARN.S1",
+   "LEARN.CHEAP"
+  ],
+  "targetSec": 60,
+  "upperSec": 90,
+  "since": "2026-10-22T13:32:09.662Z",
+  "cases": [
+   {
+    "book": "S1",
+    "sym": "GRND",
+    "fillAt": "2026-10-22T13:30:03.206Z",
+    "resolvedAt": "2026-10-22T13:31:33.991Z",
+    "sec": 91,
+    "ageSec": null,
+    "result": "resolved",
+    "by": "stop",
+    "source": "lab-protect"
+   },
+   {
+    "book": "LEARN.CHEAP",
+    "sym": "MDXG",
+    "fillAt": "2026-10-22T13:30:16.620Z",
+    "resolvedAt": "2026-10-22T13:31:49.437Z",
+    "sec": 93,
+    "ageSec": null,
+    "result": "resolved",
+    "by": "stop",
+    "source": "lab-protect"
+   }
+  ],
+  "note": "protection-sla-breach يمنع دخول OPG الجديد لـS1 وCHEAP وLEARN.S1 وLEARN.CHEAP فقط؛ الحماية والخروج مستمران وبقية الدفاتر لا تتأثر. يُرفع بـlab-clear-flags فقط."
+ },
+ "t1": {
+  "T1": {
+   "decision": "in",
+   "close": 732.92,
+   "sma": 732.359,
+   "months": 10,
+   "monthEnd": "2026-11-30",
+   "monthsUsed": [
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ]
+  },
+  "LEARN.T1": {
+   "decision": "in",
+   "close": 732.92,
+   "sma": 732.359,
+   "months": 10,
+   "monthEnd": "2026-11-30",
+   "monthsUsed": [
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+   ]
+  }
+ },
+ "tm1": {
+  "TM1": {
+   "buyDay": false,
+   "lastUnknown": false,
+   "tradingDayOfMonth": 18
+  },
+  "LEARN.TM1": {
+   "buyDay": false,
+   "lastUnknown": false,
+   "tradingDayOfMonth": 18
+  }
+ },
+ "sent": [],
+ "status": "planned",
+ "protection": [],
+ "protectionLatency": [],
+ "labStatus": {
+  "lastCompletedDay": "2026-12-23",
+  "dailyWritten": [
+   "2026-12-23"
+  ]
+ }
+}
