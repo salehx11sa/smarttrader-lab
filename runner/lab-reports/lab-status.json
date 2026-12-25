@@ -1,20 +1,15 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-25T14:12:56.392Z",
- "cmd": "lab-overnight",
+ "at": "2026-12-25T14:37:00.863Z",
+ "cmd": "lab-postopen",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
  "lastCompletedDay": "2026-12-24",
  "daysElapsed": 56,
  "trading": true,
  "halt": false,
- "entryGates": {
-  "ok": false,
-  "why": [
-   "أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
-  ]
- },
+ "entryGates": null,
  "flags": [
   {
    "id": "labrecon-2026-12-09-SPY",
@@ -234,7 +229,7 @@
   },
   "note": "الحَكَم القديم (opg) متقاعد؛ سجله محفوظ كما هو"
  },
- "fallbackExits": null,
+ "fallbackExits": [],
  "refH": {
   "id": "REF-H",
   "label": "REF-H (افتراضي، حسابي فقط)",
@@ -453,7 +448,13 @@
   ],
   "note": "protection-sla-breach يمنع دخول OPG الجديد لـS1 وCHEAP وLEARN.S1 وLEARN.CHEAP فقط؛ الحماية والخروج مستمران وبقية الدفاتر لا تتأثر. يُرفع بـlab-clear-flags فقط."
  },
- "protectPass": null,
+ "protectPass": {
+  "status": "complete",
+  "rounds": 1,
+  "exits": [],
+  "failed": [],
+  "note": "خروج الحماية يُتتبع حتى التعبئة؛ لا يُعد منتهيًا قبل زوال الكمية"
+ },
  "reconPending": {
   "active": [],
   "resolvedCount": 1
