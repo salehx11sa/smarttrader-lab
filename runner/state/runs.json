@@ -21718,5 +21718,20 @@
   "lab": true,
   "labStatus": "planned",
   "ordersSent": 0
+ },
+ {
+  "cmd": "lab-protect",
+  "start": "2026-12-25T14:29:04.009Z",
+  "startedAt": "2026-12-25T14:29:04.009Z",
+  "at": "2026-12-25T14:29:05.047Z",
+  "githubRunId": "51799770832",
+  "githubRunAttempt": "1",
+  "githubEvent": "workflow_dispatch",
+  "githubSchedule": null,
+  "reportFile": "2026-12-25T14-29-05-044Z-lab-protect.json",
+  "reportSha256": "5d12ea68fc7513dcdefe786b12ebd8dee7291c334981c7e6f5c0dbbe91ebaff2",
+  "lab": true,
+  "labStatus": "outside-window",
+  "ordersSent": 0
  }
 ]
