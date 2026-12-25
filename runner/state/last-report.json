@@ -1,10 +1,10 @@
 {
- "runId": "51846200994",
+ "runId": "51850061186",
  "runAttempt": "1",
- "cmd": "lab-postopen",
- "reportFile": "2026-12-25T20-51-00-951Z-lab-postopen.json",
- "reportSha256": "99a3e1c197ca58f0a3b6711f04627af77906f9e709c6099be77f575e86bb9745",
+ "cmd": "lab-overnight",
+ "reportFile": "2026-12-25T21-24-03-544Z-lab-overnight.json",
+ "reportSha256": "b8d84d5c0c73f3e2bc31c1098c39b57b2eeae2c25de8c627c9cda51a306f906f",
  "recorded": true,
  "exitCode": 0,
- "at": "2026-12-25T20:51:00.956Z"
+ "at": "2026-12-25T21:24:03.549Z"
 }
