@@ -22288,5 +22288,20 @@
   "lab": true,
   "labStatus": "outside-window",
   "ordersSent": 0
+ },
+ {
+  "cmd": "lab-overnight",
+  "start": "2026-12-28T23:42:02.635Z",
+  "startedAt": "2026-12-28T23:42:02.635Z",
+  "at": "2026-12-28T23:42:47.424Z",
+  "githubRunId": "52410450842",
+  "githubRunAttempt": "1",
+  "githubEvent": "workflow_dispatch",
+  "githubSchedule": null,
+  "reportFile": "2026-12-28T23-42-47-423Z-lab-overnight.json",
+  "reportSha256": "b27da536cbbbb85d3c4140060a3fb8e64b4a261996840a5e1d9c86705c9ad838",
+  "lab": true,
+  "labStatus": "outside-window",
+  "ordersSent": 0
  }
 ]
