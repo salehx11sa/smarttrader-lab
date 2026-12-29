@@ -979,15 +979,14 @@
    "base": "CHEAP",
    "virtual": true,
    "noOrders": true,
-   "equity": 13103.44,
-   "totalReturnPct": 0.796,
+   "equity": 13084.89,
+   "totalReturnPct": 0.653,
    "maxDrawdownPct": 3.866,
    "tradesClosed": 41,
    "openPositions": [
     "FMNB",
     "WOOF",
-    "TOP",
-    "FCEL"
+    "TOP"
    ],
    "trades": [
     {
