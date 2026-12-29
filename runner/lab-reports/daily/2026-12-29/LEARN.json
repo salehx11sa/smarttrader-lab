@@ -1,0 +1,47 @@
+{
+ "player": "LEARN",
+ "name": "المتعلّم",
+ "date": "2026-12-29",
+ "labVersion": "lab-0.12b",
+ "startEquity": 13000,
+ "equity": 12854.78,
+ "cash": 10645.97,
+ "dayPnl": -6.93,
+ "totalPnl": -145.22,
+ "totalReturnPct": -1.117,
+ "drawdownPct": 1.12,
+ "maxDrawdownPct": 2.34,
+ "positions": [
+  {
+   "book": "LEARN.T1",
+   "sym": "SPY",
+   "qty": 3,
+   "avgCost": 778.78,
+   "close": 736.27,
+   "value": 2208.81,
+   "entryDate": "2026-10-12"
+  }
+ ],
+ "orders": [],
+ "fills": [],
+ "tradesClosedToday": 0,
+ "tradesClosedTotal": 48,
+ "killed": null,
+ "vsRef": {
+  "refEquity": 12460.4
+ },
+ "learnWeights": {
+  "S1": 0.3125,
+  "T1": 0.125,
+  "TM1": 0.25,
+  "O1": 0.1875,
+  "CHEAP": 0.125
+ },
+ "learnBudgets": {
+  "S1": 4016.72,
+  "T1": 1606.69,
+  "TM1": 3213.38,
+  "O1": 2410.03,
+  "CHEAP": 1606.69
+ }
+}
