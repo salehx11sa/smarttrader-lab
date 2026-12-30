@@ -1,8 +1,8 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-30T21:17:29.095Z",
- "cmd": "lab-status",
+ "at": "2026-12-30T21:24:55.533Z",
+ "cmd": "lab-overnight",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
  "lastCompletedDay": "2026-12-30",
@@ -44,7 +44,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12352.22,
-   "equityNow": 12352.94,
+   "equityNow": 12353.66,
    "totalReturnPct": -4.983,
    "maxDrawdownPct": 10.7,
    "drawdownPct": 5.49,
@@ -86,7 +86,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12321.97,
-   "equityNow": 12323.17,
+   "equityNow": 12323.47,
    "totalReturnPct": -5.216,
    "maxDrawdownPct": 10.34,
    "drawdownPct": 5.62,
@@ -170,7 +170,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12834.8,
-   "equityNow": 12835.04,
+   "equityNow": 12835.1,
    "totalReturnPct": -1.271,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 1.27,
@@ -330,15 +330,15 @@
  "shadows": [
   {
    "id": "S1-h5",
-   "totalReturnPct": -2.677,
+   "totalReturnPct": -2.86,
    "maxDrawdownPct": 5.467,
-   "tradesClosed": 67
+   "tradesClosed": 69
   },
   {
    "id": "S1-h15",
-   "totalReturnPct": -0.167,
+   "totalReturnPct": -0.434,
    "maxDrawdownPct": 4.571,
-   "tradesClosed": 56
+   "tradesClosed": 59
   },
   {
    "id": "T1-sma8",
@@ -348,13 +348,13 @@
   },
   {
    "id": "T1-sma12",
-   "totalReturnPct": -3.031,
+   "totalReturnPct": -3.902,
    "maxDrawdownPct": 10.134,
    "tradesClosed": 0
   },
   {
    "id": "CHEAP-rsi5",
-   "totalReturnPct": 0.496,
+   "totalReturnPct": 0.499,
    "maxDrawdownPct": 3.866,
    "tradesClosed": 43
   }
