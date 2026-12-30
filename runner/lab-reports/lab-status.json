@@ -1,7 +1,7 @@
 {
  "tool": "SmartTrader-PaperLab-Status",
  "version": "lab-0.12b",
- "at": "2026-12-30T20:25:02.045Z",
+ "at": "2026-12-30T20:41:03.124Z",
  "cmd": "lab-postopen",
  "labStart": "2026-10-07",
  "labEnd": "2027-01-07",
@@ -9,7 +9,12 @@
  "daysElapsed": 58,
  "trading": true,
  "halt": false,
- "entryGates": null,
+ "entryGates": {
+  "ok": false,
+  "why": [
+   "أعلام توقف نشطة: lab-recon-mismatch labrecon-2026-12-09-SPY"
+  ]
+ },
  "flags": [
   {
    "id": "labrecon-2026-12-09-SPY",
@@ -44,7 +49,7 @@
    "name": "الحَكَم",
    "retired": null,
    "equityClose": 12460.4,
-   "equityNow": 12341.42,
+   "equityNow": 12355.1,
    "totalReturnPct": -4.151,
    "maxDrawdownPct": 10.7,
    "drawdownPct": 4.66,
@@ -86,7 +91,7 @@
    "name": "الصبور",
    "retired": null,
    "equityClose": 12421.87,
-   "equityNow": 12312.97,
+   "equityNow": 12325.12,
    "totalReturnPct": -4.447,
    "maxDrawdownPct": 10.34,
    "drawdownPct": 4.86,
@@ -170,7 +175,7 @@
    "name": "المتعلّم",
    "retired": null,
    "equityClose": 12854.78,
-   "equityNow": 12833,
+   "equityNow": 12835.43,
    "totalReturnPct": -1.117,
    "maxDrawdownPct": 2.34,
    "drawdownPct": 1.12,
