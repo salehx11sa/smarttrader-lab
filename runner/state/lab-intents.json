@@ -7207,5 +7207,35 @@
    "intents": [],
    "crosses": []
   }
+ ],
+ "2027-01-04": [
+  {
+   "at": "2027-01-01T00:21:40.447Z",
+   "runId": "53061440769",
+   "runStartedAt": "2027-01-01T00:21:21.752Z",
+   "intents": [
+    {
+     "book": "T1",
+     "sym": "SPY",
+     "side": "sell",
+     "qty": 15,
+     "ref": 723.41,
+     "reason": "T1: SPY تحت متوسط 10 أشهر (2026-12-31)",
+     "tif": "opg",
+     "exit": true
+    },
+    {
+     "book": "LEARN.T1",
+     "sym": "SPY",
+     "side": "sell",
+     "qty": 3,
+     "ref": 723.41,
+     "reason": "T1: SPY تحت متوسط 10 أشهر (2026-12-31)",
+     "tif": "opg",
+     "exit": true
+    }
+   ],
+   "crosses": []
+  }
  ]
 }
